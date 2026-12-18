@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\project\\zadachi\\ConsoleApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D1D20100-26A8-4FFC-AB18-3895CD549303}|ConsoleApp1\\ConsoleApp1.csproj|D:\\project\\zadachi\\ConsoleApp1\\consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1D20100-26A8-4FFC-AB18-3895CD549303}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|ConsoleApp1||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1D20100-26A8-4FFC-AB18-3895CD549303}|ConsoleApp1\\ConsoleApp1.csproj|D:\\project\\zadachi\\ConsoleApp1\\consoleapp1\\zadacha2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1D20100-26A8-4FFC-AB18-3895CD549303}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\zadacha2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1D20100-26A8-4FFC-AB18-3895CD549303}|ConsoleApp1\\ConsoleApp1.csproj|D:\\project\\zadachi\\ConsoleApp1\\consoleapp1\\zadacha1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1D20100-26A8-4FFC-AB18-3895CD549303}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\zadacha1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1D20100-26A8-4FFC-AB18-3895CD549303}|ConsoleApp1\\ConsoleApp1.csproj|D:\\project\\zadachi\\ConsoleApp1\\consoleapp1\\zadacha3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1D20100-26A8-4FFC-AB18-3895CD549303}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\zadacha3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1D20100-26A8-4FFC-AB18-3895CD549303}|ConsoleApp1\\ConsoleApp1.csproj|d:\\project\\zadachi\\consoleapp1\\consoleapp1\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "zadacha3.cs",
+              "DocumentMoniker": "D:\\project\\zadachi\\ConsoleApp1\\ConsoleApp1\\zadacha3.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\zadacha3.cs",
+              "ToolTip": "D:\\project\\zadachi\\ConsoleApp1\\ConsoleApp1\\zadacha3.cs",
+              "RelativeToolTip": "ConsoleApp1\\zadacha3.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAcwCMAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T08:16:50.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ConsoleApp1",
+              "DocumentMoniker": "D:\\project\\zadachi\\ConsoleApp1\\ConsoleApp1\\ConsoleApp1.csproj",
+              "RelativeDocumentMoniker": "ConsoleApp1\\ConsoleApp1.csproj",
+              "ToolTip": "D:\\project\\zadachi\\ConsoleApp1\\ConsoleApp1\\ConsoleApp1.csproj",
+              "RelativeToolTip": "ConsoleApp1\\ConsoleApp1.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-17T07:41:00.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "zadacha2.cs",
+              "DocumentMoniker": "D:\\project\\zadachi\\ConsoleApp1\\ConsoleApp1\\zadacha2.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\zadacha2.cs",
+              "ToolTip": "D:\\project\\zadachi\\ConsoleApp1\\ConsoleApp1\\zadacha2.cs",
+              "RelativeToolTip": "ConsoleApp1\\zadacha2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T07:27:14.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "zadacha1.cs",
+              "DocumentMoniker": "D:\\project\\zadachi\\ConsoleApp1\\ConsoleApp1\\zadacha1.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\zadacha1.cs",
+              "ToolTip": "D:\\project\\zadachi\\ConsoleApp1\\ConsoleApp1\\zadacha1.cs",
+              "RelativeToolTip": "ConsoleApp1\\zadacha1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T07:25:48.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\project\\zadachi\\ConsoleApp1\\ConsoleApp1\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Program.cs",
+              "ToolTip": "D:\\project\\zadachi\\ConsoleApp1\\ConsoleApp1\\Program.cs",
+              "RelativeToolTip": "ConsoleApp1\\Program.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAApwCQAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T07:25:30.002Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
